@@ -1,3 +1,3 @@
 # Aula-Introducao-CS
 
-#Codigo Fonte do algoritimo das notas
+# Codigo Fonte do algoritimo das notas
